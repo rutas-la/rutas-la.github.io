@@ -1,10 +1,13 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.rutasla.rutadeldia",
       "sha256_cert_fingerprints": [
+        "48:E6:88:4F:D5:E6:07:C6:87:22:0E:09:87:E4:3E:6E:1F:69:84:F4:DD:5F:72:79:C7:4F:38:DC:4E:D1:BA:0C",
         "38:BE:53:D8:BB:C9:0A:7D:D0:3A:78:54:28:61:34:6B:AA:8B:D2:F3:08:AB:42:3C:A9:45:C4:34:23:B2:6C:A6"
       ]
     }
